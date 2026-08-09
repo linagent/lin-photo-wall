@@ -1,0 +1,53 @@
+name: Bug report / Bug 反馈
+description: Report a reproducible problem in PhotoWall / 反馈可以稳定复现的问题
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please do not attach private photos.
+        感谢反馈。请勿上传私人照片，可使用无敏感信息的示例图片复现。
+  - type: input
+    id: version
+    attributes:
+      label: PhotoWall version / 版本
+      placeholder: v1.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: Windows architecture / 系统架构
+      options:
+        - x64
+        - ARM64
+        - Not sure / 不确定
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows 版本
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps / 复现步骤
+      description: Tell us exactly what you did and what happened. / 请说明操作过程和实际结果。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior / 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context / 补充信息
+      description: You may attach a screenshot or short recording using non-sensitive sample photos.
