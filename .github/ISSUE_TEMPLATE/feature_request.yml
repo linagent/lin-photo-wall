@@ -1,0 +1,24 @@
+name: Feature request / 功能建议
+description: Suggest an animation, theme, or product improvement / 建议新的动画、主题或产品改进
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to improve? / 想改进什么？
+      description: Describe the use case or problem first. / 请先说明使用场景或当前问题。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution / 建议方案
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Visual references / 视觉参考
+      description: Optional screenshots, recordings, or links. Please do not include private photos.
