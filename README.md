@@ -8,7 +8,7 @@ An Apple TV-inspired animated photo wall for Windows. Choose a local photo folde
 > PhotoWall 是独立开源项目，与 Apple Inc. 无隶属、合作或背书关系。
 
 <p align="center">
-  <img src=".github/assets/photowall-preview.png" width="900" alt="PhotoWall for Windows — desktop theme selection screen">
+  <img src=".github/assets/photowall-preview.jpg" width="900" alt="PhotoWall for Windows — theme selection and local photo start screen">
 </p>
 
 <p align="center">
